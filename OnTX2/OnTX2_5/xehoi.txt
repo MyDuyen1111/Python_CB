@@ -1,0 +1,2 @@
+Ma xe: 1, Ten xe: 1, Hang xe: 1, Loai xe: 1, Nam SX: 1, Gia ban: 1.0, Cong suat: 1.0
+Ma xe: 2, Ten xe: , Hang xe: 2, Loai xe: 2, Nam SX: 2, Gia ban: 2.0, Cong suat: 2.0
